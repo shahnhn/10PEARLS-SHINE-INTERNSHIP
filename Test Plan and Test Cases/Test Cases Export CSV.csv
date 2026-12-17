@@ -1,0 +1,79 @@
+﻿ID,Title,Suite,Type,Priority,Created
+TC-1,TC-001 – Verify successful user registration,TS-01 – Authentication and Account Management,Functional,High,12/16/2026
+TC-2,TC-002 — Verify registration with missing mandatory fields,TS-01 – Authentication and Account Management,Functional,High,12/16/2026
+TC-3,TC-003 – Verify registration with an invalid email address,TS-01 – Authentication and Account Management,Functional,High,12/16/2026
+TC-4,TC-004 – Verify registration using an already registered email address,TS-01 – Authentication and Account Management,Functional,High,12/16/2026
+TC-5,TC-005 – Verify registration with a password that does not meet the password policy,TS-01 – Authentication and Account Management,Functional,Medium,12/16/2026
+TC-6,TC-006 – Verify registration with mismatched password confirmation,TS-01 – Authentication and Account Management,Functional,Medium,12/16/2026
+TC-7,TC-007 – Verify successful login with valid credentials,TS-01 – Authentication and Account Management,Functional,High,12/16/2026
+TC-8,TC-008 – Verify login with an incorrect password,TS-01 – Authentication and Account Management,Functional,High,12/16/2026
+TC-9,TC-009 – Verify login using an unregistered email address,TS-01 – Authentication and Account Management,Functional,High,12/16/2026
+TC-10,TC-010 – Verify login with empty mandatory fields,TS-01 – Authentication and Account Management,Functional,Medium,12/16/2026
+TC-11,TC-011 – Verify that a customer can view account information,TS-01 – Authentication and Account Management,Functional,Medium,12/16/2026
+TC-12,TC-012 – Verify that a customer can update account information,TS-01 – Authentication and Account Management,Functional,Medium,12/16/2026
+TC-13,TC-013 – Verify successful logout and session termination,TS-01 – Authentication and Account Management,Functional,High,12/16/2026
+TC-14,TC-014 – Verify password reset request using a registered email address,TS-01 – Authentication and Account Management,Functional,High,12/16/2026
+TC-15,TC-015 – Verify successful password reset using a valid reset link,TS-01 – Authentication and Account Management,Functional,High,12/16/2026
+TC-16,TC-016 – Verify password reset using an invalid or expired reset link,TS-01 – Authentication and Account Management,Functional,High,12/16/2026
+TC-17,TC-017 – Verify that the book catalog displays available books,TS-02 – Book Catalog and Search,Functional,High,12/16/2026
+TC-18,TC-018 – Verify that book information is displayed correctly in the catalog,TS-02 – Book Catalog and Search,Functional,Medium,12/16/2026
+TC-19,TC-019 – Verify that book availability status is displayed accurately,TS-02 – Book Catalog and Search,Functional,Medium,12/16/2026
+TC-20,TC-020 – Verify book search by title,TS-02 – Book Catalog and Search,Functional,High,12/16/2026
+TC-21,TC-021 – Verify book search by author name,TS-02 – Book Catalog and Search,Functional,High,12/16/2026
+TC-22,TC-022 – Verify book search by category,TS-02 – Book Catalog and Search,Functional,High,12/16/2026
+TC-23,TC-023 – Verify search behavior when no matching books are found,TS-02 – Book Catalog and Search,Functional,High,12/16/2026
+TC-24,TC-024 – Verify that selecting a book opens its details page,TS-02 – Book Catalog and Search,Functional,Medium,12/16/2026
+TC-25,TC-025 – Verify that all required book details are displayed accurately,TS-02 – Book Catalog and Search,Functional,Medium,12/16/2026
+TC-26,TC-026 – Verify that an available book can be added to the cart,TS-03 – Shopping Cart Management,Functional,High,12/16/2026
+TC-27,TC-027 – Verify that an out-of-stock book cannot be added to the cart,TS-03 – Shopping Cart Management,Functional,High,12/16/2026
+TC-28,TC-028 – Verify that multiple different books can be added to the cart,TS-03 – Shopping Cart Management,Functional,Medium,12/16/2026
+TC-29,TC-029 – Verify that the customer can update a book quantity,TS-03 – Shopping Cart Management,Functional,Medium,12/16/2026
+TC-30,TC-030 – Verify that a book can be removed from the cart,TS-03 – Shopping Cart Management,Functional,High,12/16/2026
+TC-31,TC-031 – Verify that the system rejects a quantity of zero,TS-03 – Shopping Cart Management,Functional,Medium,12/16/2026
+TC-32,TC-032 – Verify that the system rejects a negative book quantity,TS-03 – Shopping Cart Management,Functional,Medium,12/16/2026
+TC-33,TC-033 – Verify that the system enforces the maximum permitted book quantity,TS-03 – Shopping Cart Management,Functional,Medium,12/16/2026
+TC-34,TC-034 – Verify the initial cart subtotal for a single book,TS-03 – Shopping Cart Management,Functional,High,12/16/2026
+TC-35,TC-035 – Verify subtotal calculation for multiple books and quantities,TS-03 – Shopping Cart Management,Functional,High,12/16/2026
+TC-36,TC-036 – Verify that the cart subtotal is recalculated after updating a quantity,TS-03 – Shopping Cart Management,Functional,High,12/16/2026
+TC-37,TC-037 – Verify that the cart subtotal is recalculated after removing a book,TS-03 – Shopping Cart Management,Functional,High,12/16/2026
+TC-38,TC-038 – Verify that only authenticated customers can proceed to checkout,TS-04 – Checkout and Payment,Functional,Critical,12/16/2026
+TC-39,TC-039 – Verify that checkout is blocked when the cart is empty,TS-04 – Checkout and Payment,Functional,High,12/16/2026
+TC-40,TC-040 – Verify that checkout displays an accurate order summary,TS-04 – Checkout and Payment,Functional,Critical,12/16/2026
+TC-41,TC-041 – Verify that order summary reflects the latest cart changes,TS-04 – Checkout and Payment,Functional,High,12/16/2026
+TC-42,TC-042 – Verify that checkout does not proceed with missing delivery address,TS-04 – Checkout and Payment,Functional,High,12/16/2026
+TC-43,TC-043 – Verify that valid delivery information allows the customer to proceed to payment,TS-04 – Checkout and Payment,Functional,High,12/16/2026
+TC-44,TC-044 – Verify that checkout prevents purchasing a book that becomes out of stock,TS-04 – Checkout and Payment,Functional,Medium,12/16/2026
+TC-45,TC-045 – Verify that checkout prevents purchasing a quantity greater than the remaining stock,TS-04 – Checkout and Payment,Functional,High,12/17/2026
+TC-46,TC-046 – Verify that successful payment creates exactly one paid order,TS-04 – Checkout and Payment,Functional,Critical,12/17/2026
+TC-47,TC-047 – Verify that a declined payment does not create a paid order,TS-04 – Checkout and Payment,Functional,Critical,12/17/2026
+TC-48,TC-048 – Verify that a delayed payment response does not create duplicate orders,TS-04 – Checkout and Payment,Functional,High,12/17/2026
+TC-49,TC-049 – Verify that repeated payment submission does not result in duplicate charges or orders,TS-04 – Checkout and Payment,Functional,Critical,12/17/2026
+TC-50,TC-050 – Verify that an order confirmation is displayed after successful payment,TS-05 – Order Management,Functional,High,12/17/2026
+TC-51,TC-051 – Verify that the order confirmation displays accurate order details,TS-05 – Order Management,Functional,High,12/17/2026
+TC-52,TC-052 – Verify that each successfully created order receives a unique order reference,TS-05 – Order Management,Functional,High,12/17/2026
+TC-53,TC-053 – Verify that a customer can view their previous orders,TS-05 – Order Management,Functional,High,12/17/2026
+TC-54,TC-054 – Verify that selecting an order displays its correct details,TS-05 – Order Management,Functional,Medium,12/17/2026
+TC-55,TC-055 – Verify that a customer cannot access another customer's order,TS-05 – Order Management,Security,Critical,12/17/2026
+TC-56,TC-056 – Verify that mandatory fields are validated on the server,TS-06 – Input Validation and Security,Functional,High,12/17/2026
+TC-57,TC-057 – Verify that invalid input is rejected when client-side validation is bypassed,TS-06 – Input Validation and Security,Security,High,12/17/2026
+TC-58,TC-058 – Verify that SQL injection attempts are handled safely,TS-06 – Input Validation and Security,Security,Critical,12/17/2026
+TC-59,TC-059 – Verify that script injection attempts are not executed,TS-06 – Input Validation and Security,Security,Critical,12/17/2026
+TC-60,TC-060 – Verify that customers cannot access another customer's account information,TS-06 – Input Validation and Security,Security,Critical,12/17/2026
+TC-61,TC-061 – Verify that unauthorized order access is prevented,TS-06 – Input Validation and Security,Security,Critical,12/17/2026
+TC-62,TC-062 – Verify that session cookies use secure attributes,TS-06 – Input Validation and Security,Security,High,12/17/2026
+TC-63,TC-063 – Verify that repeated failed login attempts trigger brute-force protection,TS-06 – Input Validation and Security,Security,High,12/17/2026
+TC-64,TC-064 – Verify that application pages are served securely over HTTPS,TS-06 – Input Validation and Security,Security,High,12/17/2026
+TC-65,TC-065 – Verify that sensitive payment information is not exposed by the application,TS-06 – Input Validation and Security,Security,High,12/17/2026
+TC-66,TC-066 – Verify that state-changing requests require CSRF protection,TS-06 – Input Validation and Security,Security,High,12/17/2026
+TC-67,TC-067 – Verify that cart prices and order totals cannot be manipulated through client-side changes,TS-06 – Input Validation and Security,Security,Critical,12/17/2026
+TC-68,TC-068 – Verify that application error responses do not expose sensitive technical information,TS-06 – Input Validation and Security,Security,High,12/17/2026
+TC-69,TC-069 – Verify that security-related events are recorded with timestamps,TS-06 – Input Validation and Security,Security,Medium,12/17/2026
+TC-70,TC-070 – Verify Page Loading Time,TS-07 – Non-Functional Testing,Performance,High,12/17/2026
+TC-71,TC-071 – Verify Search Response Time,TS-07 – Non-Functional Testing,Performance,High,12/17/2026
+TC-72,TC-072 – Verify Navigation Elements Are Accessible From Every Page,TS-07 – Non-Functional Testing,Usability,High,12/17/2026
+TC-73,TC-073 – Verify Checkout Can Be Completed Within Four Steps,TS-07 – Non-Functional Testing,Usability,High,12/17/2026
+TC-74,TC-074 – Verify Error Messages Are Clear and Helpful,TS-07 – Non-Functional Testing,Usability,Medium,12/17/2026
+TC-75,TC-075 – Verify System Availability Meets the Required Target,TS-07 – Non-Functional Testing,Performance,High,12/17/2026
+TC-76,TC-076 – Verify Cross-Browser Compatibility,TS-07 – Non-Functional Testing,Functional,High,12/17/2026
+TC-77,TC-077 – Verify Responsive Design Across Different Screen Sizes,TS-07 – Non-Functional Testing,Usability,High,12/17/2026
+TC-78,TC-078 – Verify Basic Accessibility of the Online Book Store,TS-07 – Non-Functional Testing,Usability,Medium,12/17/2026
