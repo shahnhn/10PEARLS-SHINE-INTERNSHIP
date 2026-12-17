@@ -19,12 +19,32 @@ Throughout this internship, I aim to develop knowledge and practical experience 
 - **API Testing** — Understanding API functionality, validation, and testing fundamentals.
 - **Quality Assurance Practices** — Exploring industry-standard QA workflows and best practices.
 
-
 ## Assignments
 
 | # | Assignment | Description | Status |
 |---|---|---|---|
-| 01 | Requirement Analysis | Analyzing an Online Book Store system and documenting functional requirements, non-functional requirements, user stories, and Gherkin acceptance criteria. | Completed |
+| 01 | [Requirement Analysis](./Requirement%20Analysis/) | Analyzing an Online Book Store system and documenting functional requirements, non-functional requirements, user stories, and Gherkin acceptance criteria. | Completed |
+| 02 | [Test Plan and Test Cases](./Test%20Plan%20and%20Test%20Cases/) | Creating a high-level test plan, designing 78 test cases across 7 test suites, managing test cases in Testworthy, simulating test execution, and generating execution reports. | Completed |
+
+## Assignment Highlights
+
+### Assignment 01 – Requirement Analysis
+
+- Analyzed the business requirements of a hypothetical Online Book Store.
+- Identified functional and non-functional requirements.
+- Developed structured user stories.
+- Created acceptance criteria using Gherkin syntax.
+
+### Assignment 02 – Test Plan and Test Cases
+
+- Prepared a high-level test plan.
+- Created 7 test suites containing 78 test cases.
+- Organized test cases using Testworthy.
+- Performed simulated test execution using Pass, Fail, and Blocked statuses.
+- Generated a test execution report.
+- Exported test case records from Testworthy in CSV format.
+
+**Note:** Assignment 02 used a hypothetical application. Test execution results were simulated for academic purposes and do not represent testing performed against a live application. The CSV export contains the test case metadata made available by Testworthy; complete test steps, expected results, and execution statuses were not available in its export.
 
 ## Objectives
 
@@ -38,6 +58,12 @@ My primary objectives throughout this internship are to:
 6. Build the technical and analytical skills required of a professional QA Engineer.
 
 ## Tools & Technologies
+
+Tools and technologies used or explored during the internship:
+
+- **Testworthy** — Test case management, test suite organization, test execution, and reporting.
+- **Microsoft Word** — Test plan and QA documentation.
+- **GitHub** — Version control, assignment management, and documentation.
 
 This section will be updated as I gain experience with additional testing tools and technologies.
 
