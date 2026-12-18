@@ -13,10 +13,11 @@ It serves as a central place to organize my internship assignments, document my 
 Throughout this internship, I aim to develop knowledge and practical experience in the following areas:
 
 - **Software Testing Fundamentals** — Understanding software testing principles, methodologies, and processes.
-- **Manual Testing** — Requirement analysis, test scenarios, test cases, and defect reporting.
+- **Manual Testing** — Requirement analysis, test scenarios, test cases, defect reporting, and test execution.
 - **Automation Testing** — Learning automation tools, frameworks, and scripting techniques.
 - **Requirement Analysis** — Understanding business requirements and translating them into testable documentation.
 - **API Testing** — Understanding API functionality, validation, and testing fundamentals.
+- **Bug Reporting** — Identifying, analyzing, prioritizing, and documenting software defects.
 - **Quality Assurance Practices** — Exploring industry-standard QA workflows and best practices.
 
 ## Assignments
@@ -25,6 +26,7 @@ Throughout this internship, I aim to develop knowledge and practical experience 
 |---|---|---|---|
 | 01 | [Requirement Analysis](./Requirement%20Analysis/) | Analyzing an Online Book Store system and documenting functional requirements, non-functional requirements, user stories, and Gherkin acceptance criteria. | Completed |
 | 02 | [Test Plan and Test Cases](./Test%20Plan%20and%20Test%20Cases/) | Creating a high-level test plan, designing 78 test cases across 7 test suites, managing test cases in Testworthy, simulating test execution, and generating execution reports. | Completed |
+| 03 | [Bug Reporting](./Bug%20Reporting/) | Researching reported defects, documenting structured bug reports, evaluating defect severity and priority, and preparing release notes. | Completed |
 
 ## Assignment Highlights
 
@@ -46,6 +48,14 @@ Throughout this internship, I aim to develop knowledge and practical experience 
 
 **Note:** Assignment 02 used a hypothetical application. Test execution results were simulated for academic purposes and do not represent testing performed against a live application. The CSV export contains the test case metadata made available by Testworthy; complete test steps, expected results, and execution statuses were not available in its export.
 
+### Assignment 03 – Bug Reporting
+
+- Found defects in a sample web application.
+- Compiled structured bug reports covering defect descriptions, reproduction steps, expected and actual results, severity, and priority.
+- Categorized findings across functional, validation, UI/UX, and usability areas.
+- Prepared release notes summarizing the reported defects and overall quality observations.
+- Organized the bug reports and release notes in an Excel workbook.
+
 ## Objectives
 
 My primary objectives throughout this internship are to:
@@ -63,6 +73,7 @@ Tools and technologies used or explored during the internship:
 
 - **Testworthy** — Test case management, test suite organization, test execution, and reporting.
 - **Microsoft Word** — Test plan and QA documentation.
+- **Microsoft Excel** — Bug report documentation and release notes.
 - **GitHub** — Version control, assignment management, and documentation.
 
 This section will be updated as I gain experience with additional testing tools and technologies.
