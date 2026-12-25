@@ -1,4 +1,4 @@
-# Assignment 4: API Testing
+# Assignment 04: API Testing
 
 The project demonstrates functional API testing using **Postman** and basic load testing using **Apache JMeter**, with [JSONPlaceholder](https://jsonplaceholder.typicode.com/) as the target REST API.
 
