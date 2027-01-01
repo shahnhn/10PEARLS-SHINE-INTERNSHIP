@@ -85,6 +85,5 @@ The report can be opened using:
 ```bash
 npx playwright show-report
 ```
-## Author
 
 QA Automation Assignment – Playwright UI Testing
